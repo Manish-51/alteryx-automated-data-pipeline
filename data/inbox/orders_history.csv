@@ -1,0 +1,6 @@
+OrderID,CustomerID,OrderDate,Category,Quantity,UnitPrice,Status
+O008,C02,2026-10-04,Electronics,1,8999,Completed
+O009,C03,2026-10-11,Grocery,25,60,Completed
+O010,C04,2026-10-19,Furniture,4,1800,Completed
+O011,C05,2026-10-23,Grocery,5,-40,Completed
+O012,C01,2026-10-29,Electronics,3,650,Completed

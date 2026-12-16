@@ -1,0 +1,4 @@
+﻿OrderID,CustomerID,Category,Status,OrderDate,Quantity,UnitPrice,LineTotal,OrderMonth,CustomerName,Region,Name1,Name2,CompanyName,Currency,HighValueLimit,HighValue,IssueReason
+O005,C01,Grocery,Completed,2026-11-09,0,90,0,2026-11,Asha Roy,East,Asha,Roy,Demo Retail,INR,5000,No,Missing or invalid quantity
+O011,C05,Grocery,Completed,2026-10-23,5,-40,-200,2026-10,Priya Sen,East,Priya,Sen,Demo Retail,INR,5000,No,Missing or invalid price
+O007,C99,Furniture,Completed,2026-11-12,2,3100,6200,2026-11,,,,,,,,,Customer not found

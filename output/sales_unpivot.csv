@@ -1,0 +1,17 @@
+﻿Region,Name,Value
+North,Electronics,8999
+North,Furniture,
+North,Grocery,1200
+North,Unknown,
+West,Electronics,
+West,Furniture,7200
+West,Grocery,
+West,Unknown,1350
+South,Electronics,
+South,Furniture,7200
+South,Grocery,1500
+South,Unknown,
+East,Electronics,4950
+East,Furniture,
+East,Grocery,
+East,Unknown,

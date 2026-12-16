@@ -1,0 +1,9 @@
+﻿OrderID,CustomerID,Category,Status,OrderDate,Quantity,UnitPrice,LineTotal,OrderMonth,CustomerName,Region,Name1,Name2,CompanyName,Currency,HighValueLimit,HighValue,IssueReason
+O012,C01,Electronics,Completed,2026-10-29,3,650,1950,2026-10,Asha Roy,East,Asha,Roy,Demo Retail,INR,5000,No,""
+O001,C01,Electronics,Completed,2026-11-02,2,1500,3000,2026-11,Asha Roy,East,Asha,Roy,Demo Retail,INR,5000,No,""
+O010,C04,Furniture,Completed,2026-10-19,4,1800,7200,2026-10,John Dsouza,West,John,Dsouza,Demo Retail,INR,5000,Yes,""
+O004,C04,Unknown,Completed,2026-11-07,3,450,1350,2026-11,John Dsouza,West,John,Dsouza,Demo Retail,INR,5000,No,""
+O008,C02,Electronics,Completed,2026-10-04,1,8999,8999,2026-10,Ravi Kumar,North,Ravi,Kumar,Demo Retail,INR,5000,Yes,""
+O002,C02,Grocery,Completed,2026-11-03,10,120,1200,2026-11,Ravi Kumar,North,Ravi,Kumar,Demo Retail,INR,5000,No,""
+O009,C03,Grocery,Completed,2026-10-11,25,60,1500,2026-10,Meena Iyer,South,Meena,Iyer,Demo Retail,INR,5000,No,""
+O003,C03,Furniture,Completed,2026-11-05,1,7200,7200,2026-11,Meena Iyer,South,Meena,Iyer,Demo Retail,INR,5000,Yes,""
