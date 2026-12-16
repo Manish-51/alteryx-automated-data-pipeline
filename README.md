@@ -4,8 +4,23 @@ A robust, modular data pipeline built with Alteryx to automate ingestion, cleani
 
 ![Workflow Architecture](workflow_architecture.png)
 
-## Overview
-This pipeline provides a scalable, set-and-forget solution for processing daily sales data. It handles incoming CSVs, enriches them with customer data, enforces business rules, and routes data into specific output channels for reporting, auditing, and logging.
+## Architecture Overview
+![Architecture Diagram](architecture_diagram.png)
+
+This project is structured around a modular Alteryx agent-based architecture, ensuring scalable and automated data processing:
+
+```text
+INPUT AGENT ──► CONNECTION AGENT ──► DATA PROFILING ──► DATA CLEANSING
+      │                                                      │
+      ▼                                                      ▼
+OUTPUT AGENT ◄── AUTOMATION AGENT ◄── VALIDATION ◄── TRANSFORMATION ◄── JOIN & MERGE
+      │
+      ▼
+POWER BI LIVE DASHBOARD
+```
+
+### Detailed Pipeline Workflow
+![Pipeline Architecture](architecture_diagram.png)
 
 ## Features
 *   **Automatic Ingestion**: Dynamically picks up new files from the `data/inbox` directory.
