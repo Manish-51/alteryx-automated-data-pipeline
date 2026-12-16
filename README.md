@@ -1,58 +1,62 @@
-# Alteryx Automated Data Pipeline
+# 🚀 Alteryx Automated Data Pipeline: Engineering Excellence
 
-A robust, modular data pipeline built with Alteryx to automate ingestion, cleaning, transformation, and analysis of sales data.
+[![Alteryx](https://img.shields.io/badge/Alteryx-20A5DA?style=for-the-badge&logo=alteryx&logoColor=white)](https://alteryx.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Manish-51)
 
-![Workflow Architecture](workflow_architecture.png)
+Welcome to my **Automated Data Pipeline** project. This repository represents a robust, production-grade automation system designed to eliminate manual data entry, enforce data quality standards, and deliver real-time insights to business stakeholders.
 
-## Architecture Overview
+---
+
+## 🏗️ Pipeline Architecture
+This system is architected to handle end-to-end data lifecycles—from ingestion to visual intelligence.
+
 ![Architecture Diagram](architecture_diagram.png)
 
-This project is structured around a modular Alteryx agent-based architecture, ensuring scalable and automated data processing:
+---
 
-```text
-INPUT AGENT ──► CONNECTION AGENT ──► DATA PROFILING ──► DATA CLEANSING
-      │                                                      │
-      ▼                                                      ▼
-OUTPUT AGENT ◄── AUTOMATION AGENT ◄── VALIDATION ◄── TRANSFORMATION ◄── JOIN & MERGE
-      │
-      ▼
-POWER BI LIVE DASHBOARD
-```
+## 💎 Why This Solution?
+As an automation engineer, I built this to solve the common bottleneck of manual data preparation.
+*   **Scale**: Handles diverse data sources (SQL, API, Cloud, Flat Files).
+*   **Quality**: Built-in automated profiling, cleaning, and business rule enforcement.
+*   **Efficiency**: Reduces turnaround time from hours of manual prep to **zero-touch automation**.
+*   **Insight**: Delivers clean, structured data directly to Power BI for actionable business intelligence.
 
-### Detailed Pipeline Workflow
-![Pipeline Architecture](architecture_diagram.png)
+---
 
-## Features
-*   **Automatic Ingestion**: Dynamically picks up new files from the `data/inbox` directory.
-*   **Data Integrity**: Performs auto-profiling, deduplication, and standardisation.
-*   **Advanced Routing**: Splits valid records from business-rule exceptions.
-*   **Analytics-Ready**: Generates summary tables (regions/categories), pivoted data, and running totals.
-*   **Operational Logging**: Maintains a timestamped execution log.
+## 🛠️ The Core Engine
+The pipeline operates as a modular, agent-based ecosystem:
 
-## Project Structure
+| Agent | Responsibility |
+| :--- | :--- |
+| **Input** | Dynamic Ingestion (SQL, APIs, CSVs) |
+| **Profiling** | Automated Data Quality & Anomaly Detection |
+| **Transformation** | Complex Business Logic & Pivoting |
+| **Validation** | Automated Exception Routing |
+| **Automation** | Scheduling, Logging, & Alerting |
+
+---
+
+## 🎓 Hire Me!
+I am a passionate **Data Engineering and Automation Specialist** looking for new opportunities to drive efficiency and data-driven cultures.
+
+### 🌟 What I Bring to Your Team:
+*   **Expertise in Alteryx & Automation**: Proven track record of building automated pipelines that scale.
+*   **Data Quality Advocacy**: I believe clean data is the foundation of every great decision.
+*   **Technical Versatility**: Proficient in transforming raw business requirements into robust technical architectures.
+*   **Commitment to Excellence**: I don't just build pipelines; I build reliable, self-maintaining systems.
+
+**Let's build the future of data together.**
+📧 [Contact me on GitHub](https://github.com/Manish-51) | Let's connect and discuss how I can bring automation and engineering rigor to your organization.
+
+---
+
+## 📂 Project Structure
 ```text
 .
-├── Alteryx_Agent_Pipeline.yxmd   # Main Alteryx Workflow
-├── SETUP.md                      # Quick-start guide
-├── data/
-│   ├── inbox/                    # Drop .csv files here
-│   ├── customers.csv             # Customer master data
-│   └── settings.csv              # Business logic config
-├── output/                       # Output destination for processed data
-└── workflow_architecture.png     # Pipeline Overview
+├── Alteryx_Agent_Pipeline.yxmd   # Core Workflow
+├── architecture_diagram.png      # System Overview
+├── data/                         # Master data & Inbox
+└── output/                       # Processed reporting tables
 ```
 
-## How it works
-1.  **Ingestion**: Files from `data/inbox` are unioned with `customers.csv`.
-2.  **Cleaning**: Fields are standardized, duplicates are removed, and cancelled orders are filtered out.
-3.  **Transformation**: Joined with `settings.csv` to apply business rules and check for unmatched records (exception routing).
-4.  **Analysis**: Data is aggregated into multiple formats: clean sales reports, pivoted tables, and running totals.
-
-## Deployment Options
-*   **Local Automation**: Use Windows Task Scheduler to run the Alteryx engine via CLI:
-    `"C:\Program Files\Alteryx\bin\AlteryxEngineCmd.exe" "Alteryx_Agent_Pipeline.yxmd"`
-*   **Analytic App**: Create an Analytic App (.yxwz) with file browse functionality for user-driven uploads.
-*   **Server/Cloud**: Upload the workflow to Alteryx Server or Alteryx Cloud and configure scheduled runs.
-
-## License
-MIT
+*Built with passion for clean, scalable, and automated data solutions.*
