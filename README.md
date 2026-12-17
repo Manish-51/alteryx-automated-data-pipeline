@@ -43,6 +43,11 @@
 ## 🏗️ Architecture
 
 <div align="center">
+
+<img src="agent_architecture.png" alt="Alteryx Automated Data Pipeline - 10 Agent Architecture" width="820"/>
+
+*The full agent stack - from raw file drop to live Power BI dashboard.*
+
 </div>
 
 ```mermaid
@@ -104,6 +109,7 @@ git clone https://github.com/Manish-51/alteryx-automated-data-pipeline.git
 ```text
 alteryx-automated-data-pipeline/
 ├── Alteryx_Agent_Pipeline.yxmd     # ⭐ the full workflow (39 tools)
+├── agent_architecture.png          # 🖼️ 10-agent architecture poster
 ├── SETUP.md                        # scheduling & analytic-app guide
 ├── data/
 │   ├── inbox/                      # 📥 drop new CSVs here
