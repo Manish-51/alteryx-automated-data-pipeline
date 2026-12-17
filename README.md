@@ -169,8 +169,8 @@ alteryx-automated-data-pipeline/
 ### 📬 Let's talk
 
 [![GitHub](https://img.shields.io/badge/GitHub-@Manish--51-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Manish-51)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE)
-[![Email](https://img.shields.io/badge/Email-Reach%20Out-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your-email@example.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/Manish-Maiti)
+[![Email](https://img.shields.io/badge/Email-Reach%20Out-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your-maitimanish1924.com)
 
 **⭐ Star this repo if it inspired your next automation — and let's build yours together.**
 
