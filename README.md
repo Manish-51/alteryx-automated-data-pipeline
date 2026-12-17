@@ -43,7 +43,6 @@
 ## 🏗️ Architecture
 
 <div align="center">
-<img src="architecture_diagram.png" alt="Alteryx Automated Data Pipeline Architecture" width="700"/>
 </div>
 
 ```mermaid
@@ -105,7 +104,6 @@ git clone https://github.com/Manish-51/alteryx-automated-data-pipeline.git
 ```text
 alteryx-automated-data-pipeline/
 ├── Alteryx_Agent_Pipeline.yxmd     # ⭐ the full workflow (39 tools)
-├── architecture_diagram.png        # architecture visual
 ├── SETUP.md                        # scheduling & analytic-app guide
 ├── data/
 │   ├── inbox/                      # 📥 drop new CSVs here
